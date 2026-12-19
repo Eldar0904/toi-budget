@@ -4,11 +4,13 @@ A Kazakh-language app prototype for planning a Kazakh wedding (той) within a 
 
 ![Той бюджеті home screen](toi-cover.png)
 
+[Landing page](https://eldar0904.github.io/toi-budget/) · [Open the app](https://eldar0904.github.io/toi-budget/app/)
+
 **Status:** clickable prototype. All vendors, profiles, ratings and prices are sample data. There are no accounts, bookings or payments.
 
 ## Run it
 
-Open `index.html` in a browser. There is nothing to install or build. The fonts load from Google Fonts; without internet the app falls back to system fonts.
+Open `index.html` for the landing page or `app/index.html` for the app. There is nothing to install or build. The fonts load from Google Fonts; without internet the app falls back to system fonts.
 
 ## What it does
 
@@ -22,11 +24,15 @@ Prices follow the guest count and date. Weekends add 15% and June–August adds 
 
 ## How it is built
 
-Everything is in `index.html`: plain HTML, CSS and JavaScript with no framework. Hall interiors and portraits are drawn as SVG in code. Choices are saved in the browser's local storage on that device only.
+The landing page is `index.html`, with its app screenshots in `images/`. The app is `app/index.html`. Both are plain HTML, CSS and JavaScript with no framework. Hall interiors and portraits are drawn as SVG in code. Choices are saved in the browser's local storage on that device only.
+
+In `app/index.html`:
 
 - Vendors and prices: the `CATS` array
 - Starting names, date, budget and choices: the `DEF` object
 - Weekend and summer price increases: the `mult` function (the labels that show the percentages are written separately)
+
+The landing page's guest slider has its own copy of the four hall prices, in the `H` array in `index.html`.
 
 ## Still to do
 

@@ -26,6 +26,8 @@ Prices follow the guest count and date. Weekends add 15% and June–August adds 
 
 The landing page is `index.html`, with its app screenshots in `images/`. The app is `app/index.html`. Both are plain HTML, CSS and JavaScript with no framework. Hall interiors and portraits are drawn as SVG in code. Choices are saved in the browser's local storage on that device only.
 
+Social graphics, captions and their editable source are in `socials/`.
+
 In `app/index.html`:
 
 - Vendors and prices: the `CATS` array
